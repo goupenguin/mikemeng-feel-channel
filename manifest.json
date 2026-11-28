@@ -1,5 +1,19 @@
 {
-  "contentVersion": "0.1.18",
+  "contentVersion": "0.1.18.1",
   "minShellVersionCode": 19,
-  "files": []
+  "apply": "live",
+  "files": [
+    {
+      "path": "lines.json",
+      "sha256": "9ed35d15c35e98c7974084fed6238e7de9b84e35e293b5a7ed657fe5f68272c2",
+      "size": 62,
+      "url": "https://raw.githubusercontent.com/goupenguin/mikemeng-feel-channel/main/lines.json"
+    },
+    {
+      "path": "notes.txt",
+      "sha256": "73e51dec126258f80c9c52648452508c636b670d4f7d705ef3b836339d521eb2",
+      "size": 61,
+      "url": "https://raw.githubusercontent.com/goupenguin/mikemeng-feel-channel/main/notes.txt"
+    }
+  ]
 }
